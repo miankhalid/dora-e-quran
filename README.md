@@ -80,3 +80,4 @@ So, please don't hesitate to mention any mistake that you may find in the notes 
 4. [quran.com](https://quran.com/) for more surah info.
 5. [Revelation order of Surahs](https://tanzil.net/docs/revelation_order) as per some scholars. The chronology is a subject of scholarly opinion and some Surahs were revealed in parts at different times.
 6. [Ruku Subjects](https://github.com/mushtaqak/learnings/blob/master/islamic/ruku-subjects.pdf) - Download from here
+7. [Feham Ul Quran by Prof. Qalb Basheer Khawar Butt](https://ia803204.us.archive.org/9/items/feham-ul-quran-low-res/Feham-Ul-Quran%28Low%20Res%29.pdf)
