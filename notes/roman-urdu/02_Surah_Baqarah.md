@@ -195,6 +195,9 @@
 
 #### Ruku 6 [47-59]
 
+- Ruku ka khulasa
+  - Allah ki naimaton ka taqaza shukar aur ita'at hai.
+
 - Bani Israel ko Allah ki naimaton ki yaad-dihani:
   - Fir'aun se nijaat, darya ka phatna aur doosri naimatein.
   - In naimaton ke bawajood unki nafarmani.
@@ -207,10 +210,22 @@
   - Mann-o-Salwa aur doosri naimatein.
   - Allah ke ahkaam mein nafarmani ka anjaam jese k Hittatun wala waqia.
 
-- Ruku ka khulasa:
-  - Allah ki naimaton ka taqaza shukar aur ita'at hai.
+#### Ruku 7 [60-61]
 
-#### Ruku 7-14 [59-121]
+- Ruku ka khulasa
+  - Allah ki na-shukri aur nafarmani qaumon ki zillat ka sabab banti hai.
+
+- Bani Israel ke liye pani ka intezam
+  - Hazrat Musa (AS) ki dua se pathar se 12 chashme jaari hue, har qabeelay ke liye alag chashma.
+
+- Mann-o-Salwa ki na-shukri
+  - Bani Israel ne Mann-o-Salwa se bezari ka izhar kiya aur sabziyon, daal, piyaz waghera ka mutaliba kiya.
+  - Hazrat Musa (AS) ne behtar rizq chhor kar kamtar cheezein maangne par unhein tanbeeh ki.
+
+- Zillat ka sabab
+  - Allah ki ayaat ka inkar aur nafarmani unki zillat aur Allah ke ghazab ka sabab bani.
+
+#### Ruku 8-14 [62-121]
 
 
 ### Ruku 15-18 (4 ruku) [122:152]
