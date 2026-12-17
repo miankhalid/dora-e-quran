@@ -167,7 +167,8 @@
 
 ### Ruku 5-14 (10 ruku) [40-121]
 
-Yeh 10 ruku Bani Israil ke sath qalam hai.
+- Yeh 10 ruku Bani Israil ke sath qalam hai.
+- Ruku 5 mein dawat aor khulasa hai, baqi ke jo 9 ruku hain us me lagatar Bani Israil ko malaamat ki gayi hai.
 
 #### Ruku 5 [40-46]
 
@@ -192,7 +193,25 @@ Yeh 10 ruku Bani Israil ke sath qalam hai.
 - Dusro ko achai ki talqain karte ho aor khud apne aap ko bhool jaty ho.
 - Allah ki madad Namaz aor sabar se haasil karo. Yeh bohat mushkil cheez hai.
 
-#### Ruku 6-14 [47-121]
+#### Ruku 6 [47-59]
+
+- Bani Israel ko Allah ki naimaton ki yaad-dihani:
+  - Fir'aun se nijaat, darya ka phatna aur doosri naimatein.
+  - In naimaton ke bawajood unki nafarmani.
+
+- Bachray ki parastish:
+  - Hazrat Musa (AS) ki ghair-maujoodgi mein shirk.
+  - Allah ki taraf se tauba aur maghfirat ka mauqa.
+
+- Allah ki naimaton ki na-shukri:
+  - Mann-o-Salwa aur doosri naimatein.
+  - Allah ke ahkaam mein nafarmani ka anjaam jese k Hittatun wala waqia.
+
+- Ruku ka khulasa:
+  - Allah ki naimaton ka taqaza shukar aur ita'at hai.
+
+#### Ruku 7-14 [59-121]
+
 
 ### Ruku 15-18 (4 ruku) [122:152]
 
