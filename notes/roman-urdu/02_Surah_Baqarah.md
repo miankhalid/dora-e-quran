@@ -102,7 +102,7 @@
 
 #### Ruku 3 [21-29]
 
-- Quran ki dawat ka khulasa es ruku main.
+- Ruku ka khulasa: Quran ki dawat ka khulasa es ruku main.
 - Sirf Allah ki ibaadat karo.
   - Touheed ka maala. Touheed bil amal.
 - Quran ka dawa Allah ka kalam.
@@ -124,7 +124,7 @@
   
 #### Ruku 4 [30-39]
 
-- Es ruku me insan ko khilafat (representative of Allah) sonpne ka zikar hai.
+- Ruku ka khulasa: Es ruku me insan ko khilafat (representative of Allah) sonpne ka zikar hai.
   - 3 saahib-e-sha'oor takhleeq hai Allah paak ki (jin me "main" ki shanakht hai.)
     - Malaik: Noor se paida kiye gaye. Jo Allah ka hukm hai, bs wohi karte hain. (noori)
     - Jinn: Aag se paida kiye gaye (naari)
@@ -172,7 +172,7 @@
 
 #### Ruku 5 [40-46]
 
-- Subject: Es ruku Bani Israil ko dawat di ja rahi.
+- Ruku ka khulasa: Es ruku Bani Israil ko dawat di ja rahi.
 - Israil lafzi mana:
   - Isr -> Aseer -> Qaidi
   - Eel -> Allah ka naam
@@ -195,8 +195,7 @@
 
 #### Ruku 6 [47-59]
 
-- Ruku ka khulasa
-  - Allah ki naimaton ka taqaza shukar aur ita'at hai.
+- Ruku ka khulasa: Allah ki naimaton ka taqaza shukar aur ita'at hai.
 
 - Bani Israel ko Allah ki naimaton ki yaad-dihani:
   - Fir'aun se nijaat, darya ka phatna aur doosri naimatein.
@@ -212,8 +211,7 @@
 
 #### Ruku 7 [60-61]
 
-- Ruku ka khulasa
-  - Allah ki na-shukri aur nafarmani qaumon ki zillat ka sabab banti hai.
+- Ruku ka khulasa: Allah ki na-shukri aur nafarmani qaumon ki zillat ka sabab banti hai.
 
 - Bani Israel ke liye pani ka intezam
   - Hazrat Musa (AS) ki dua se pathar se 12 chashme jaari hue, har qabeelay ke liye alag chashma.
@@ -225,7 +223,22 @@
 - Zillat ka sabab
   - Allah ki ayaat ka inkar aur nafarmani unki zillat aur Allah ke ghazab ka sabab bani.
 
-#### Ruku 8-14 [62-121]
+#### Ruku 8 [62-71]
+
+- Bani Israel se ahad:
+  - Allah ne unse ahad liya aur Koh-e-Toor ko unke upar buland kiya.
+  - Unhon ne ahad ke bawajood nafarmani ki.
+
+- Hafta ke din ki nafarmani:
+  - Bani Israel ne Allah ke hukm ki khilaf warzi ki aur is par sakht saza mili aor bandar ki shakal me badale gaye.
+  - Yeh waqia doosron ke liye ibrat bana.
+
+- *Gaaye ka waqia*:
+  - Hazrat Musa (AS) ne Allah ke hukm se gaaye zabah karne ka kaha.
+  - Bani Israel ne baar baar sawalat karke mamle ko mushkil banaya.
+  - Unki asal kami Allah ke hukm ke samne foran ita'at na karna thi.
+
+#### Ruku 9-14 [72-121]
 
 
 ### Ruku 15-18 (4 ruku) [122:152]
