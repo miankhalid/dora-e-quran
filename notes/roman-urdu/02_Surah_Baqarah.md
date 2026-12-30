@@ -238,10 +238,29 @@
   - Bani Israel ne baar baar sawalat karke mamle ko mushkil banaya.
   - Unki asal kami Allah ke hukm ke samne foran ita'at na karna thi.
 
-#### Ruku 9-14 [72-121]
+#### Ruku 9 [72-82]
 
+- Qatl ka waqia aur Allah ki qudrat:
+  - Bani Israel ke darmiyan qatl ka mamla hua, Allah ne gaaye ke zariye haqeeqat zahir kar di.
+  - Gaye ke ghost k tikre ko qatal howe bande par alagaye jo zinda howa aor qaatil ka bata kar phr murda hogaya.
+  - Is nishani ke bawajood unke dil sakht ho gaye.
+
+- Yahood deen mein tahreef aor tabdeeli :
+  - Unke kuch log Allah ke kalaam ko samajhne ke baad jaan boojh kar badalte thay sirf chand paiso ke liye.
+  - Allah se koi baat chhupi nahi reh sakti.
+  - Kuch log apne haath se likh kar use Allah ki taraf mansoob karte thay taa-ke dunyawi faida hasil karein.
+
+- Amaani
+  - Yahood apne aap ko samjhty hain ke Allah unko saza nai de ga aor dozakh me nai daly ga.
+  - Agar daala bhi to chand din ke liye phr wo jannat me jaye gy.
+  - Sirf apne aap ko najat yafta samajhna kaafi nahi.
+  - Imaan aur nek aamaal hi najat ka zariya hain.
+
+#### Ruku 10-14 [83-121]
 
 ### Ruku 15-18 (4 ruku) [122:152]
+
+### Ruku 19-40 (20 ruku) [153:286]
 
 </details>
 <details>
