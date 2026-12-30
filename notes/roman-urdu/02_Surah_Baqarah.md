@@ -256,7 +256,23 @@
   - Sirf apne aap ko najat yafta samajhna kaafi nahi.
   - Imaan aur nek aamaal hi najat ka zariya hain.
 
-#### Ruku 10-14 [83-121]
+#### Ruku 10 [83-86]
+
+- Bani Israel se ahad:
+  - Tawheed, walidain se husn-e-sulook, aur zarooratmandon ki madad.
+  - Namaz, zakat aur logon se achi baat karne ka hukm.
+
+- Ek aor Ahad ki khilaf warzi:
+  - Aapas mein qatl aur apne logon ko gharon se nikalna.
+  - Hazrat Yosha AS ke zamane me jab Jeriko fateh kiya to 12 qabaail ne 12 hukoomat banai.
+    - Aapaas me phr larne lagye ek dosri hukoomat se.
+    - Jo log baagh gaye kahi aor phr ghulam ban gaye waha kahin to Yahood unko fidya de kar azad kara rhe.
+    - Unko nikaal dena inka par haram tha lekin yeh ek kam kar rhe aor ek ko chor rahe thy.
+  - Kitab ke kuch ahkaam maanna aur kuch chhor dena.
+
+- Dunyawi faide ke liye Aakhirat ko nazarandaz karna sakht nuqsan hai.
+
+#### Ruku 11-14 [87-121]
 
 ### Ruku 15-18 (4 ruku) [122:152]
 
