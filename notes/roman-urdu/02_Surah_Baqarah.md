@@ -318,7 +318,37 @@
   - Jadoo seekhna nuqsan aur azaab ka sabab hai.
   - Imaan aur taqwa Allah ke nazdeek behtar hain.
 
-#### Ruku 13-14 [104-121]
+#### Ruku 13 [104-112]
+
+- Adab-e-guftagu:
+  - Nabi ﷺ se adab ke saath baat karne ka hukm.
+  - Kuffar ki baaton mein aakar deen se door na hona.
+  - Imaan waly Raina keh rhy thy yane hamari riyat karein aor repeat karein Aye Nabi SAW.
+    - Yahood Raaeena keh rhe thy yani hamare charwahy.
+    - Woh es trh guftagoo me alfaz ko badal dete aor kehty thy hamne to Raina kaha hai. Aor andar khush hoty thy.
+  - Imaan walo ko kaha gaya ke Anzurna (hamari taraf dekhiye ya sunaiye)
+
+- Ahl-e-Kitab aor Kufaar hasad ki wajah se haq ka inkar kiya.
+  - Yahood musalmaano ko hasad ki wajha se iman se hata dena chahty thy.
+  - Iman walo ko muaaf aor sabar aor ignore karne ka gaya for time being.
+  
+- Deen ek hai lekin shareeyat me farq raha hai.
+  - Purani shariyat ke huqam ya cheezein mansookh ho sakti hain.
+  - Lekin main ahem cheez Touheed aor main pillars same rahe hain.
+  - Yahood keh rahe thy k agar yeh wohi deen hai to shariyat e Moosa e honi chahye na us tarah ho.
+  - Shariyat ke yeh wo waqat aor zamany ke lihaz se ahkam o hukam badal sakty hain, yeh Allah ki Aayat hain.
+  - Allah esi wajha se farma rhe ke jo hukam mansookh ya bhula diye jaty hain to us se aor behtr ahkam laya jata hai.
+
+- Namaz aur zakat ki pabandi ka hukm. Aor nek Amal ki talqain.
+
+- Jannat ka raasta
+  - Sirf da'won se Jannat nahi milti, nek aamaal zaroori hain.
+    - Yahood keh rhe thy ke Yahood o Nasaara ke ilawa koi Jannat me nai jaye ga. (Amaani = Khuwaishein)
+  - Allah ke saamne apne aap ko jhuka dena aur nek amal karna.
+
+#### Ruku 14 [112-121]
+
+- TODO
 
 ### Ruku 15-18 (4 ruku) [122:152]
 
