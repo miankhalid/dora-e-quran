@@ -38,7 +38,7 @@
 - 152 ayahs
 - pichle logo ke hawale se bayyan (Yahood, Bani Israil)
 
-### 1-4 Ruku [1-39]
+### Ruku 1-4 (4 ruku) [1-39]
 
 - Quran ki hiqmat aor phalsafa ka khulasa jo Makki Quran me nazzul ho chukata (2/3 Quran nazul ho chuka tha 12-13 saal mein)
 
@@ -302,17 +302,17 @@
 
 #### Ruku 12 [97-103]
 
-- Jibraeel (AS) aur Quran:
+- Jibraeel (AS) aur Quran
   - Jibraeel (AS) Allah ke hukm se Quran nazil karte hain.
   - Jibraeel AS par ilzam lagaya ke unho ne dushmani ki hai aor hamare me se kisi par Kalaam e Paak nazil ni kiya.
     - Yani ya to dushmani ki hai ya dhoka kha gaye aor galti Jibrael ki hai.
   - Allah, farishton aur Rasoolon se dushmani kufr hai.
 
-- Ahad ki khilaf warzi:
+- Ahad ki khilaf warzi
   - Bani Israel ne Allah ke ahad ko baar baar toda.
   - Allah ki Kitab ko nazarandaz kiya.
 
-- Jadoo aur imtihan:
+- Jadoo aur imtihan
   - Hazrat Sulaiman (AS) par jadoo ka ilzam ghalat tha.
   - Harut aur Marut logon ke liye imtihan thay.
   - Jadoo seekhna nuqsan aur azaab ka sabab hai.
@@ -320,7 +320,7 @@
 
 #### Ruku 13 [104-112]
 
-- Adab-e-guftagu:
+- Adab-e-guftagu
   - Nabi ﷺ se adab ke saath baat karne ka hukm.
   - Kuffar ki baaton mein aakar deen se door na hona.
   - Imaan waly Raina keh rhy thy yane hamari riyat karein aor repeat karein Aye Nabi SAW.
@@ -348,11 +348,36 @@
 
 #### Ruku 14 [112-121]
 
-- TODO
+- Nasara aur Yahood ke jhagre aur da'we be-bunyad hain. EK dsure ko kehty thy yeh haq par nai hum haq par hain.
+
+- Masajid ka ehtram
+  - Allah ki masajid mein zikr aur ibadat se rokna zulm hai.
+  - Kufaar ne Muslimaan ko Masjid e Haram aany se aor namaz parhne se roka howa tha.
+  - Mashriq aur Maghrib Allah hi ke hain.
+    - Jis taraf bhi moonh karo Allah wahan hai.
+    - Yeh ijtimaiyat ke liye Qibla banaya howa.
+
+- Allah ki koi olad nai.
+  - Kaafir Farishto ko Allah ki betiyaan kehty thy.
+  - Nasara log Issa AS ko Allah ka beta kehty thy.
+  - Yahood Uzair AS ko Allah ka beta kehty thy.
+  - Allah har cheez ka Malik aur Khaliq hai.
+    - Ibdah: Kisi cheez ko baghair kisi cheez ke bana
+    - Khalq: Kisi cheez ko kisi cheez se banana.
+  - Woh jab kisi kaam ka irada karta hai to kehta hai "Kun" aur woh ho jata hai.
+
+- Muhammad SAW ka kam khushkhabri aor khabar karna hai.
+  - Haq wazeh karna achy tareeky se.
+  - Nabi SAW se Yahood aor Nasara ko ni poocha jaye ga ke yeh logo ne nai laya Islam.
+  - Haq wazeh hone ke bawajood kuch log inkar karte hain.
+
+- Allah ki Kitab ki tilawat karne wale haqeeqi imaan wale hain.
+  - Tilawat ka haqeeqi matlab quran ke lafzon par amal bhi karte jana.
+  - Jo jo parha jaye sath sath uski perwi karein.
 
 ### Ruku 15-18 (4 ruku) [122:152]
 
-### Ruku 19-40 (20 ruku) [153:286]
+### Ruku 19-40 (22 ruku) [153:286]
 
 </details>
 <details>
