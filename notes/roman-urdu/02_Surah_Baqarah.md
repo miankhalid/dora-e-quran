@@ -272,7 +272,35 @@
 
 - Dunyawi faide ke liye Aakhirat ko nazarandaz karna sakht nuqsan hai.
 
-#### Ruku 11-14 [87-121]
+#### Ruku 11 [87-96]
+
+- Rasool aor Nabi mein faraq
+  - Rasool
+    - Har Nabi Rasool hai.
+    - Jab Nabi kisi qom ko hidayat bejhne ke liye bejha jaye to wo Rasool ho jaye ga.
+    - Rasool qatal nai ho sakty.
+  - Nabi
+    - Har Nabi Rasool nai hai.
+    - Wo khaas Wali aor hidaayat aafta hain.
+
+- Rasoolon ki na-farmani
+  - Hazrat Isa (AS) ko mojizaat diye gaye, magar Bani Israel ne kai Nabion ko jhutlaya.
+  - Apni khwahish ke khilaf paigham aane par takabbur kiya.
+  - Kuch Nabi ko qatal kiya ya koshish aor kuch ko jhutlaya.
+
+- Quran ka inkar
+  - Pehle duaen karte thy Yahood k qabail (Banu Nuzeer, Nabu Qainqa aor Banu Quraiza)
+    - Aakhri Nabi SAW ke nazool ke liye ta ke fateh mile unko Arab ke kufaar ke khilaf.
+  - Allah ki taraf se aayi Kitab ko hasad aur zid ki wajah se na maana (halan ke sab pata tha)
+  - Apni pasand ke deen ko hi haq samajhte rahe.
+    - Wo chah rhe thy ke Bani Israil se aakhri Nabi ho.
+    - Aor hasad kar rhe thy Bani Ismail se aakhri Nabi kiyu aya.
+    - Aor zid aor takabaur kiya.
+
+- Jhoote da'we (Amaani): Jannat ko sirf apne liye khaas samajhna, magar apne aamaal ki wajah se maut se darte rahe.
+- Duniya ki mohabbat: Lambi zindagi ki khwahish Aakhirat ke azaab se nahi bacha sakti.
+
+#### Ruku 12-14 [97-121]
 
 ### Ruku 15-18 (4 ruku) [122:152]
 
