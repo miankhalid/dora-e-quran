@@ -300,7 +300,25 @@
 - Jhoote da'we (Amaani): Jannat ko sirf apne liye khaas samajhna, magar apne aamaal ki wajah se maut se darte rahe.
 - Duniya ki mohabbat: Lambi zindagi ki khwahish Aakhirat ke azaab se nahi bacha sakti.
 
-#### Ruku 12-14 [97-121]
+#### Ruku 12 [97-103]
+
+- Jibraeel (AS) aur Quran:
+  - Jibraeel (AS) Allah ke hukm se Quran nazil karte hain.
+  - Jibraeel AS par ilzam lagaya ke unho ne dushmani ki hai aor hamare me se kisi par Kalaam e Paak nazil ni kiya.
+    - Yani ya to dushmani ki hai ya dhoka kha gaye aor galti Jibrael ki hai.
+  - Allah, farishton aur Rasoolon se dushmani kufr hai.
+
+- Ahad ki khilaf warzi:
+  - Bani Israel ne Allah ke ahad ko baar baar toda.
+  - Allah ki Kitab ko nazarandaz kiya.
+
+- Jadoo aur imtihan:
+  - Hazrat Sulaiman (AS) par jadoo ka ilzam ghalat tha.
+  - Harut aur Marut logon ke liye imtihan thay.
+  - Jadoo seekhna nuqsan aur azaab ka sabab hai.
+  - Imaan aur taqwa Allah ke nazdeek behtar hain.
+
+#### Ruku 13-14 [104-121]
 
 ### Ruku 15-18 (4 ruku) [122:152]
 
